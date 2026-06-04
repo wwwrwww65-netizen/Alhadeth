@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>النشاطات والإعلانات - دار الحديث السلفية بكرش</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1B4332',
+                        secondary: '#2D5A27',
+                        gold: '#D4AF37',
+                    },
+                    fontFamily: {
+                        tajawal: ['Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-tajawal">
+
+    <!-- Header -->
+    <header class="bg-primary text-white sticky top-0 z-50 transition-all">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-reverse space-x-4">
+                <div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center text-primary font-bold text-xl">د</div>
+                <h1 class="text-xl md:text-2xl font-bold">دار الحديث السلفية بكرش</h1>
+            </div>
+
+            <ul class="hidden md:flex space-x-reverse space-x-6 text-lg">
+                <li><a href="index.html" class="hover:text-gold transition-colors">الرئيسية</a></li>
+                <li><a href="audio.html" class="hover:text-gold transition-colors">الصوتيات</a></li>
+                <li><a href="articles.html" class="hover:text-gold transition-colors">المقالات</a></li>
+                <li><a href="library.html" class="hover:text-gold transition-colors">المكتبة</a></li>
+                <li><a href="activities.html" class="text-gold font-bold">النشاطات</a></li>
+            </ul>
+
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-secondary border-t border-primary-light">
+            <ul class="flex flex-col p-4 space-y-4">
+                <li><a href="index.html" class="block hover:text-gold">الرئيسية</a></li>
+                <li><a href="audio.html" class="block hover:text-gold">الصوتيات</a></li>
+                <li><a href="articles.html" class="block hover:text-gold">المقالات</a></li>
+                <li><a href="library.html" class="block hover:text-gold">المكتبة</a></li>
+                <li><a href="activities.html" class="block text-gold">النشاطات</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="py-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">النشاطات والإعلانات</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">تابع أحدث أخبار الدار، والأنشطة الدعوية، والبرامج العلمية المباشرة والمسجلة.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Main Activity Feed -->
+                <div class="lg:col-span-2 space-y-8">
+                    <!-- Activity 1 (Video) -->
+                    <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
+                        <div class="aspect-video">
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/28vPjW3_iS8" title="Activity Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center space-x-reverse space-x-2 mb-3">
+                                <span class="bg-red-100 text-red-600 text-xs font-bold px-2 py-1 rounded">فيديو</span>
+                                <span class="text-gray-400 text-xs">منذ يومين</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-primary mb-4">تغطية مرئية لافتتاح الدورة العلمية الثامنة</h3>
+                            <p class="text-gray-600 leading-relaxed">
+                                استعرضنا في هذا الفيديو جانباً من حفل افتتاح الدورة العلمية السنوية التي تقيمها الدار، بحضور عدد كبير من المشايخ وطلاب العلم من مختلف المناطق.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Activity 2 -->
+                    <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100 flex flex-col md:flex-row">
+                        <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Activity Image" class="w-full md:w-64 h-64 md:h-auto object-cover">
+                        <div class="p-6">
+                            <div class="flex items-center space-x-reverse space-x-2 mb-3">
+                                <span class="bg-blue-100 text-blue-600 text-xs font-bold px-2 py-1 rounded">خبر</span>
+                                <span class="text-gray-400 text-xs">منذ أسبوع</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-primary mb-3">زيارة وفد من علماء الأمة لمقر الدار</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                تشرفت دار الحديث بكرش بزيارة كريمة من عدد من المشايخ والعلماء، حيث اطلعوا على سير العملية التعليمية وأثنوا على الجهود المبذولة في خدمة السنة...
+                            </p>
+                            <button class="text-primary font-bold hover:text-gold">التفاصيل الكاملة ←</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar (Announcements) -->
+                <div class="space-y-8">
+                    <div class="bg-primary text-white p-8 rounded-2xl">
+                        <h3 class="text-xl font-bold mb-6 border-b border-gold/50 pb-2">إعلانات هامة</h3>
+                        <div class="space-y-6">
+                            <div class="border-r-2 border-gold pr-4">
+                                <h4 class="font-bold mb-1">بدء التسجيل في معهد السنة</h4>
+                                <p class="text-gray-300 text-sm">نعلن عن فتح باب القبول للعام الدراسي الجديد 1446هـ...</p>
+                                <span class="text-gold text-xs">ينتهي في 20 شوال</span>
+                            </div>
+                            <div class="border-r-2 border-gold pr-4">
+                                <h4 class="font-bold mb-1">مسابقة حفظ القرآن الكريم</h4>
+                                <p class="text-gray-300 text-sm">تقيم الدار مسابقتها الكبرى لحفظ القرآن وتجويده للفئات العمرية...</p>
+                                <span class="text-gold text-xs">موعد المسابقة: 15 رمضان</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center">
+                        <h3 class="text-lg font-bold text-primary mb-4">اشترك في قناة التليجرام</h3>
+                        <p class="text-gray-500 text-sm mb-6">ليصلك جديد الدروس والأنشطة والمقالات العلمية أولاً بأول.</p>
+                        <a href="#" class="inline-block bg-secondary text-white px-8 py-3 rounded-xl font-bold hover:bg-gold transition-all w-full">انضم إلينا الآن</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-12 pb-6">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-xl font-bold mb-4 border-b-2 border-gold pb-2 inline-block">عن الدار</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    دار الحديث السلفية بكرش، صرح علمي شامخ يعنى بنشر العلم الشرعي وفق الكتاب والسنة وبفهم سلف الأمة.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-4 border-b-2 border-gold pb-2 inline-block">روابط سريعة</h3>
+                <ul class="space-y-2 text-gray-300">
+                    <li><a href="audio.html" class="hover:text-gold transition-colors">أحدث المحاضرات</a></li>
+                    <li><a href="articles.html" class="hover:text-gold transition-colors">مقالات علمية</a></li>
+                    <li><a href="library.html" class="hover:text-gold transition-colors">تحميل الكتب</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-4 border-b-2 border-gold pb-2 inline-block">تواصل معنا</h3>
+                <div class="flex space-x-reverse space-x-4 mb-4">
+                    <a href="#" class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-gold hover:text-primary transition-all" title="تليجرام">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.69-.52.35-.99.53-1.41.52-.46-.01-1.35-.26-2.01-.48-.81-.27-1.45-.42-1.39-.88.03-.24.37-.48 1.02-.73 4-1.74 6.67-2.88 8-3.46 3.81-1.65 4.6-1.93 5.11-1.94.11 0 .37.03.54.16.14.11.18.26.2.38.01.07.01.15.01.22z"/></svg>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-gold hover:text-primary transition-all" title="يوتيوب">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.612 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-gold hover:text-primary transition-all" title="واتساب">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.012 2c-5.508 0-9.987 4.479-9.987 9.988 0 1.758.459 3.474 1.33 4.988l-1.413 5.163 5.282-1.386c1.464.799 3.11 1.222 4.788 1.222 5.508 0 9.988-4.479 9.988-9.988 0-5.509-4.48-9.988-9.988-9.988zm6.052 14.156c-.248.699-1.241 1.319-1.704 1.397-.463.078-1.063.14-3.089-.699-2.593-1.074-4.269-3.709-4.399-3.882-.129-.172-1.054-1.401-1.054-2.673 0-1.272.666-1.897.902-2.155.237-.258.516-.322.688-.322.172 0 .344.001.494.008.16.008.376-.06.589.451.215.517.731 1.785.795 1.914.065.129.108.279.022.451-.086.173-.129.279-.258.43-.13.151-.272.336-.388.451-.129.129-.265.269-.115.526.149.257.662 1.092 1.418 1.763.974.866 1.794 1.134 2.052 1.263.258.129.408.107.559-.064.15-.172.645-.752.817-.1.172.654.516 1.083.516s.344.172.516.258c.172.086.344.129.589-.022.247-.15 1.419-.667 1.677-.946.258-.279.258-.537.182-.699-.076-.162-.279-.258-.559-.398z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 mt-12 pt-6 border-t border-gray-700 text-center text-gray-400">
+            <p>&copy; 2024 جميع الحقوق محفوظة لدار الحديث السلفية بكرش</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
